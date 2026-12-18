@@ -42,7 +42,7 @@ class SiteStructureTests(unittest.TestCase):
     def test_core_external_links_exist(self) -> None:
         expected_links = {
             "/podcast/",
-            "https://stanford.edu/~qysun/",
+            "/stanford/",
             "https://www.linkedin.com/in/qingyun-sun",
             "https://scholar.google.com/citations?user=POXzrBYAAAAJ&hl=en",
             "https://x.com/BillSun_AI",
